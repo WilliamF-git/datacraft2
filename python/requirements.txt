@@ -1,0 +1,6 @@
+sc2reader
+psycopg[binary]
+sqlalchemy
+pandas
+jupyterlab
+matplotlib
